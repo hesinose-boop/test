@@ -1,0 +1,2516 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- ═══════════════════════════════════════════════
+       SEO: META TITLE & DESCRIPTION
+       Change title and description to match your brand
+  ═══════════════════════════════════════════════ -->
+  <title>StackSphere — Best AI & SaaS Tools Reviews, Comparisons & Guides</title>
+  <meta name="description" content="Discover the best AI tools and SaaS software with expert reviews, comparisons, and step-by-step guides. Save time and money with StackSphere." />
+
+  <!-- ═══════════════════════════════════════════════
+       SEO: OPEN GRAPH TAGS
+       Replace og:url and og:image with your real values
+  ═══════════════════════════════════════════════ -->
+  <meta property="og:title" content="StackSphere — Best AI & SaaS Tools Reviews & Comparisons" />
+  <meta property="og:description" content="Expert AI & SaaS tool reviews, honest comparisons, and step-by-step guides for builders and entrepreneurs." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://yourdomain.com" />
+  <meta property="og:image" content="https://yourdomain.com/og-image.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <!-- ═══════════════════════════════════════════════
+       FONTS
+       Montserrat for headings, Lato as Hero font substitute
+  ═══════════════════════════════════════════════ -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&family=Lato:wght@300;400;700;900&display=swap" rel="stylesheet" />
+
+  <style>
+    /* ═══════════════════════════════════════════════════════════════════
+       ░░  CSS VARIABLES — CHANGE COLORS HERE EASILY  ░░
+       ═══════════════════════════════════════════════════════════════════ */
+    :root {
+      /* PRIMARY PALETTE */
+      --navy:      #101f52;
+      --blue:      #7ea7e9;
+      --ice:       #daeffe;
+
+      /* SECONDARY PALETTE */
+      --cream:     #f1e8c1;
+      --orange:    #f4653e;
+
+      /* NEUTRALS */
+      --white:     #ffffff;
+      --off-white: #f8fafd;
+      --gray-100:  #f0f4fb;
+      --gray-200:  #e2e8f5;
+      --gray-400:  #94a3c0;
+      --gray-600:  #5a6a8a;
+      --dark:      #0a1330;
+
+      /* TYPOGRAPHY */
+      --font-heading: 'Montserrat', sans-serif;
+      --font-ui:      'Lato', sans-serif;
+
+      /* SPACING */
+      --section-pad: 96px;
+      --radius-sm:   8px;
+      --radius-md:   16px;
+      --radius-lg:   24px;
+      --radius-xl:   32px;
+
+      /* SHADOWS */
+      --shadow-sm:   0 2px 8px rgba(16,31,82,0.07);
+      --shadow-md:   0 8px 32px rgba(16,31,82,0.11);
+      --shadow-lg:   0 20px 64px rgba(16,31,82,0.14);
+      --shadow-glow: 0 0 40px rgba(126,167,233,0.25);
+    }
+
+    /* ═══════════════════════════════════════════
+       RESET & BASE
+    ═══════════════════════════════════════════ */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html { scroll-behavior: smooth; font-size: 16px; }
+
+    body {
+      font-family: var(--font-ui);
+      background-color: var(--white);
+      color: var(--navy);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    img { max-width: 100%; display: block; }
+    a { text-decoration: none; color: inherit; }
+    ul { list-style: none; }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    .section { padding: var(--section-pad) 0; }
+
+    /* ═══════════════════════════════════════════
+       TYPOGRAPHY HELPERS
+    ═══════════════════════════════════════════ */
+    h1, h2, h3, h4 {
+      font-family: var(--font-heading);
+      font-weight: 500;
+      line-height: 1.2;
+      letter-spacing: -0.02em;
+    }
+
+    .badge {
+      font-family: var(--font-ui);
+      font-weight: 900;
+      font-size: 11px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+
+    .ui-text {
+      font-family: var(--font-ui);
+      font-weight: 400;
+    }
+
+    .ui-text-light {
+      font-family: var(--font-ui);
+      font-weight: 300;
+    }
+
+    /* ═══════════════════════════════════════════
+       BUTTONS
+    ═══════════════════════════════════════════ */
+    /* CTA BUTTON — PRIMARY */
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--orange);
+      color: var(--white);
+      font-family: var(--font-ui);
+      font-weight: 700;
+      font-size: 15px;
+      padding: 14px 28px;
+      border-radius: var(--radius-sm);
+      border: 2px solid var(--orange);
+      cursor: pointer;
+      transition: background 0.22s, transform 0.18s, box-shadow 0.22s;
+      white-space: nowrap;
+    }
+    .btn-primary:hover {
+      background: #e5502b;
+      border-color: #e5502b;
+      transform: translateY(-2px);
+      box-shadow: 0 8px 28px rgba(244,101,62,0.32);
+    }
+
+    /* CTA BUTTON — SECONDARY */
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: transparent;
+      color: var(--navy);
+      font-family: var(--font-ui);
+      font-weight: 700;
+      font-size: 15px;
+      padding: 14px 28px;
+      border-radius: var(--radius-sm);
+      border: 2px solid var(--gray-200);
+      cursor: pointer;
+      transition: border-color 0.22s, background 0.22s, transform 0.18s;
+    }
+    .btn-secondary:hover {
+      border-color: var(--blue);
+      background: var(--ice);
+      transform: translateY(-2px);
+    }
+
+    /* CTA BUTTON — GHOST (light bg) */
+    .btn-ghost {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(255,255,255,0.12);
+      color: var(--white);
+      font-family: var(--font-ui);
+      font-weight: 700;
+      font-size: 15px;
+      padding: 14px 28px;
+      border-radius: var(--radius-sm);
+      border: 2px solid rgba(255,255,255,0.3);
+      cursor: pointer;
+      transition: background 0.22s, border-color 0.22s, transform 0.18s;
+    }
+    .btn-ghost:hover {
+      background: rgba(255,255,255,0.22);
+      border-color: rgba(255,255,255,0.6);
+      transform: translateY(-2px);
+    }
+
+    /* ═══════════════════════════════════════════
+       SECTION LABEL (small badge above headings)
+    ═══════════════════════════════════════════ */
+    .section-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      background: var(--ice);
+      color: var(--navy);
+      font-family: var(--font-ui);
+      font-weight: 900;
+      font-size: 11px;
+      letter-spacing: 0.13em;
+      text-transform: uppercase;
+      padding: 6px 14px;
+      border-radius: 999px;
+      border: 1px solid var(--blue);
+      margin-bottom: 20px;
+    }
+
+    .section-label .dot {
+      width: 6px; height: 6px;
+      border-radius: 50%;
+      background: var(--orange);
+    }
+
+    /* ═══════════════════════════════════════════
+       1. ANNOUNCEMENT BAR
+       Change the text & link inside the <a> tag
+    ═══════════════════════════════════════════ */
+    .announcement-bar {
+      background: var(--navy);
+      color: var(--ice);
+      text-align: center;
+      padding: 10px 24px;
+      font-family: var(--font-ui);
+      font-size: 13px;
+      font-weight: 400;
+    }
+
+    .announcement-bar strong { font-weight: 700; color: var(--cream); }
+
+    /* ANNOUNCEMENT LINK */
+    .announcement-bar a {
+      color: var(--blue);
+      font-weight: 700;
+      margin-left: 8px;
+      text-decoration: underline;
+      text-underline-offset: 2px;
+      transition: color 0.2s;
+    }
+    .announcement-bar a:hover { color: var(--cream); }
+
+    /* ═══════════════════════════════════════════
+       2. STICKY NAVBAR
+       Change navigation links in the <ul> below
+    ═══════════════════════════════════════════ */
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(255,255,255,0.92);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border-bottom: 1px solid var(--gray-200);
+      padding: 0 24px;
+    }
+
+    .navbar-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 64px;
+      gap: 24px;
+    }
+
+    /* ── LOGO HERE ── */
+    .navbar-logo {
+      font-family: var(--font-heading);
+      font-weight: 800;
+      font-size: 20px;
+      color: var(--navy);
+      letter-spacing: -0.04em;
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      white-space: nowrap;
+    }
+
+    .navbar-logo .logo-icon {
+      width: 32px; height: 32px;
+      background: var(--navy);
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .navbar-logo .logo-icon svg { width: 18px; height: 18px; }
+
+    /* NAVIGATION LINKS — change hrefs & text */
+    .navbar-links {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .navbar-links a {
+      font-family: var(--font-ui);
+      font-weight: 400;
+      font-size: 14px;
+      color: var(--gray-600);
+      padding: 8px 14px;
+      border-radius: var(--radius-sm);
+      transition: color 0.2s, background 0.2s;
+    }
+
+    .navbar-links a:hover {
+      color: var(--navy);
+      background: var(--gray-100);
+    }
+
+    .navbar-cta {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .navbar-cta .btn-primary { padding: 9px 20px; font-size: 13px; }
+
+    /* ═══════════════════════════════════════════
+       3. HERO SECTION
+    ═══════════════════════════════════════════ */
+    .hero {
+      background: linear-gradient(155deg, var(--navy) 0%, #162b6e 55%, #1a3480 100%);
+      padding: 100px 24px 80px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    /* Decorative radial glow */
+    .hero::before {
+      content: '';
+      position: absolute;
+      top: -120px; right: -120px;
+      width: 600px; height: 600px;
+      background: radial-gradient(circle, rgba(126,167,233,0.18) 0%, transparent 70%);
+      pointer-events: none;
+    }
+
+    .hero::after {
+      content: '';
+      position: absolute;
+      bottom: -80px; left: -80px;
+      width: 400px; height: 400px;
+      background: radial-gradient(circle, rgba(244,101,62,0.1) 0%, transparent 70%);
+      pointer-events: none;
+    }
+
+    .hero-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 64px;
+      align-items: center;
+      position: relative;
+      z-index: 1;
+    }
+
+    .hero-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(218,239,254,0.12);
+      border: 1px solid rgba(126,167,233,0.35);
+      color: var(--ice);
+      font-family: var(--font-ui);
+      font-weight: 700;
+      font-size: 11px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      padding: 6px 14px;
+      border-radius: 999px;
+      margin-bottom: 24px;
+    }
+
+    .hero-eyebrow .live-dot {
+      width: 6px; height: 6px;
+      background: #4ade80;
+      border-radius: 50%;
+      animation: pulse-dot 2s infinite;
+    }
+
+    @keyframes pulse-dot {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.6; transform: scale(1.4); }
+    }
+
+    /* H1 — Main hero heading */
+    .hero-heading {
+      font-family: var(--font-heading);
+      font-weight: 500;
+      font-size: clamp(32px, 4.5vw, 54px);
+      color: var(--white);
+      line-height: 1.12;
+      letter-spacing: -0.03em;
+      margin-bottom: 24px;
+    }
+
+    .hero-heading .accent {
+      color: var(--blue);
+      font-weight: 300;
+    }
+
+    .hero-heading .highlight {
+      position: relative;
+      display: inline-block;
+    }
+
+    .hero-heading .highlight::after {
+      content: '';
+      position: absolute;
+      bottom: 4px; left: 0;
+      width: 100%; height: 3px;
+      background: var(--orange);
+      border-radius: 2px;
+    }
+
+    .hero-subtext {
+      font-family: var(--font-heading);
+      font-weight: 300;
+      font-size: 18px;
+      color: rgba(218,239,254,0.82);
+      line-height: 1.65;
+      margin-bottom: 40px;
+      max-width: 500px;
+    }
+
+    /* CTA BUTTON GROUP */
+    .hero-cta-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      align-items: center;
+      margin-bottom: 40px;
+    }
+
+    .hero-social-proof {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .hero-avatars {
+      display: flex;
+    }
+
+    .hero-avatars span {
+      width: 34px; height: 34px;
+      border-radius: 50%;
+      border: 2px solid var(--navy);
+      background: var(--blue);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 13px;
+      margin-left: -8px;
+      color: var(--navy);
+      font-weight: 700;
+    }
+
+    .hero-avatars span:first-child { margin-left: 0; }
+
+    .hero-social-proof p {
+      font-size: 13px;
+      color: rgba(218,239,254,0.7);
+    }
+
+    .hero-social-proof p strong { color: var(--ice); }
+
+    /* HERO VISUAL CARD */
+    .hero-visual {
+      position: relative;
+    }
+
+    .hero-card {
+      background: rgba(255,255,255,0.06);
+      border: 1px solid rgba(126,167,233,0.25);
+      border-radius: var(--radius-lg);
+      padding: 28px;
+      backdrop-filter: blur(8px);
+    }
+
+    .hero-card-title {
+      font-family: var(--font-ui);
+      font-weight: 700;
+      font-size: 13px;
+      color: var(--ice);
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin-bottom: 20px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .hero-card-title .dot { width: 7px; height: 7px; background: #4ade80; border-radius: 50%; }
+
+    .hero-tool-list { display: flex; flex-direction: column; gap: 12px; }
+
+    .hero-tool-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(126,167,233,0.15);
+      border-radius: var(--radius-sm);
+      padding: 12px 16px;
+      transition: background 0.2s, border-color 0.2s;
+    }
+
+    .hero-tool-item:hover {
+      background: rgba(255,255,255,0.1);
+      border-color: rgba(126,167,233,0.35);
+    }
+
+    .hero-tool-left { display: flex; align-items: center; gap: 12px; }
+
+    .hero-tool-icon {
+      width: 36px; height: 36px;
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 18px;
+    }
+
+    .hero-tool-name {
+      font-family: var(--font-ui);
+      font-weight: 700;
+      font-size: 14px;
+      color: var(--white);
+    }
+
+    .hero-tool-cat {
+      font-size: 12px;
+      color: rgba(218,239,254,0.55);
+    }
+
+    .hero-tool-badge {
+      font-family: var(--font-ui);
+      font-weight: 700;
+      font-size: 11px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: rgba(244,101,62,0.2);
+      color: #fca88e;
+      border: 1px solid rgba(244,101,62,0.3);
+    }
+
+    .hero-tool-badge.green {
+      background: rgba(74,222,128,0.14);
+      color: #86efac;
+      border-color: rgba(74,222,128,0.3);
+    }
+
+    /* ═══════════════════════════════════════════
+       4. TRUST BADGES
+    ═══════════════════════════════════════════ */
+    .trust-bar {
+      background: var(--gray-100);
+      border-top: 1px solid var(--gray-200);
+      border-bottom: 1px solid var(--gray-200);
+      padding: 28px 24px;
+    }
+
+    .trust-bar-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 40px;
+    }
+
+    .trust-item {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      color: var(--gray-600);
+      font-size: 14px;
+      font-weight: 400;
+    }
+
+    .trust-item .trust-icon {
+      width: 36px; height: 36px;
+      background: var(--white);
+      border: 1px solid var(--gray-200);
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 18px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .trust-item strong { color: var(--navy); font-weight: 700; }
+
+    /* ═══════════════════════════════════════════
+       5. FEATURED AI TOOLS
+    ═══════════════════════════════════════════ */
+    .tools-section { background: var(--white); }
+
+    .tools-header {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      margin-bottom: 48px;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    .tools-header-left h2 {
+      font-size: clamp(26px, 3.5vw, 38px);
+      color: var(--navy);
+    }
+
+    .tools-header-left p {
+      font-size: 16px;
+      color: var(--gray-600);
+      margin-top: 10px;
+      max-width: 520px;
+    }
+
+    .tools-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+      gap: 24px;
+    }
+
+    /* ── TOOL CARD ── */
+    .tool-card {
+      background: var(--white);
+      border: 1px solid var(--gray-200);
+      border-radius: var(--radius-md);
+      padding: 28px;
+      transition: transform 0.22s, box-shadow 0.22s, border-color 0.22s;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .tool-card::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 3px;
+      background: linear-gradient(90deg, var(--blue), var(--orange));
+      opacity: 0;
+      transition: opacity 0.22s;
+    }
+
+    .tool-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-lg);
+      border-color: var(--blue);
+    }
+
+    .tool-card:hover::before { opacity: 1; }
+
+    .tool-card-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      margin-bottom: 18px;
+    }
+
+    .tool-logo {
+      width: 52px; height: 52px;
+      border-radius: var(--radius-sm);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 26px;
+      background: var(--gray-100);
+      border: 1px solid var(--gray-200);
+    }
+
+    .tool-tag {
+      font-family: var(--font-ui);
+      font-weight: 700;
+      font-size: 11px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+
+    .tool-tag.featured {
+      background: rgba(244,101,62,0.1);
+      color: var(--orange);
+      border: 1px solid rgba(244,101,62,0.25);
+    }
+
+    .tool-tag.new {
+      background: rgba(74,222,128,0.1);
+      color: #16a34a;
+      border: 1px solid rgba(74,222,128,0.3);
+    }
+
+    .tool-tag.popular {
+      background: rgba(126,167,233,0.15);
+      color: #2563eb;
+      border: 1px solid rgba(126,167,233,0.35);
+    }
+
+    .tool-card h3 {
+      font-family: var(--font-heading);
+      font-weight: 500;
+      font-size: 18px;
+      color: var(--navy);
+      margin-bottom: 8px;
+    }
+
+    .tool-card p {
+      font-size: 14px;
+      color: var(--gray-600);
+      line-height: 1.6;
+      margin-bottom: 18px;
+    }
+
+    .tool-rating {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      margin-bottom: 18px;
+    }
+
+    .stars { color: #f59e0b; font-size: 13px; letter-spacing: 1px; }
+
+    .rating-score {
+      font-weight: 700;
+      font-size: 14px;
+      color: var(--navy);
+    }
+
+    .rating-count { font-size: 13px; color: var(--gray-400); }
+
+    .tool-pricing {
+      font-size: 13px;
+      color: var(--gray-600);
+      margin-bottom: 20px;
+    }
+
+    .tool-pricing strong { color: var(--navy); font-weight: 700; }
+
+    .tool-card-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-top: 18px;
+      border-top: 1px solid var(--gray-100);
+    }
+
+    .tool-card-footer a.try-link {
+      font-family: var(--font-ui);
+      font-weight: 700;
+      font-size: 13px;
+      color: var(--orange);
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      transition: gap 0.2s;
+    }
+
+    .tool-card-footer a.try-link:hover { gap: 8px; }
+
+    .tool-card-footer a.review-link {
+      font-size: 13px;
+      color: var(--gray-400);
+      font-weight: 400;
+      transition: color 0.2s;
+    }
+
+    .tool-card-footer a.review-link:hover { color: var(--navy); }
+
+    /* ═══════════════════════════════════════════
+       6. SAAS COMPARISON SECTION
+    ═══════════════════════════════════════════ */
+    .comparison-section { background: var(--off-white); }
+
+    .comparison-wrapper {
+      max-width: 960px;
+      margin: 0 auto;
+    }
+
+    .comparison-heading {
+      text-align: center;
+      margin-bottom: 48px;
+    }
+
+    .comparison-heading h2 {
+      font-size: clamp(26px, 3.5vw, 36px);
+      color: var(--navy);
+      margin-bottom: 12px;
+    }
+
+    .comparison-heading p {
+      color: var(--gray-600);
+      font-size: 16px;
+    }
+
+    .comparison-table-wrap {
+      overflow-x: auto;
+      border-radius: var(--radius-md);
+      box-shadow: var(--shadow-md);
+      border: 1px solid var(--gray-200);
+    }
+
+    table.comparison-table {
+      width: 100%;
+      border-collapse: collapse;
+      background: var(--white);
+      font-size: 14px;
+    }
+
+    .comparison-table th {
+      font-family: var(--font-heading);
+      font-weight: 500;
+      font-size: 14px;
+      color: var(--gray-600);
+      padding: 18px 20px;
+      text-align: left;
+      background: var(--gray-100);
+      border-bottom: 1px solid var(--gray-200);
+    }
+
+    .comparison-table th:first-child {
+      width: 200px;
+      border-radius: var(--radius-md) 0 0 0;
+    }
+
+    .comparison-table td {
+      padding: 16px 20px;
+      border-bottom: 1px solid var(--gray-100);
+      color: var(--navy);
+      vertical-align: middle;
+    }
+
+    .comparison-table tr:last-child td { border-bottom: none; }
+    .comparison-table tr:last-child td:first-child { border-radius: 0 0 0 var(--radius-md); }
+
+    .comparison-table .tool-name-cell {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-weight: 700;
+    }
+
+    .comparison-table .tool-name-cell .emoji {
+      font-size: 22px;
+      width: 36px;
+    }
+
+    .check { color: #16a34a; font-size: 16px; }
+    .cross { color: #dc2626; font-size: 16px; }
+    .partial { color: #d97706; font-size: 16px; }
+
+    .price-cell { font-weight: 700; color: var(--navy); }
+    .price-free { color: #16a34a; font-weight: 700; }
+
+    .winner-row td { background: rgba(218,239,254,0.4); }
+    .winner-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      background: var(--navy);
+      color: var(--cream);
+      font-size: 10px;
+      font-weight: 700;
+      padding: 3px 8px;
+      border-radius: 999px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin-left: 8px;
+    }
+
+    .comparison-cta {
+      text-align: center;
+      margin-top: 36px;
+    }
+
+    .comparison-cta p {
+      font-size: 14px;
+      color: var(--gray-600);
+      margin-top: 14px;
+    }
+
+    /* ═══════════════════════════════════════════
+       7. CATEGORIES SECTION
+    ═══════════════════════════════════════════ */
+    .categories-section { background: var(--white); }
+
+    .categories-header {
+      text-align: center;
+      margin-bottom: 56px;
+    }
+
+    .categories-header h2 {
+      font-size: clamp(26px, 3.5vw, 38px);
+      color: var(--navy);
+      margin-bottom: 14px;
+    }
+
+    .categories-header p {
+      font-size: 17px;
+      color: var(--gray-600);
+      max-width: 540px;
+      margin: 0 auto;
+    }
+
+    .categories-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 28px;
+    }
+
+    /* ── CATEGORY CARD ── */
+    .category-card {
+      border: 1px solid var(--gray-200);
+      border-radius: var(--radius-lg);
+      padding: 36px 32px;
+      background: var(--white);
+      transition: transform 0.22s, box-shadow 0.22s, border-color 0.22s;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .category-card::after {
+      content: '';
+      position: absolute;
+      bottom: 0; right: 0;
+      width: 80px; height: 80px;
+      border-radius: 50%;
+      opacity: 0.06;
+      transition: opacity 0.22s, transform 0.22s;
+      transform: translate(30%, 30%);
+    }
+
+    .category-card.cat-1::after { background: var(--orange); }
+    .category-card.cat-2::after { background: var(--blue); }
+    .category-card.cat-3::after { background: var(--navy); }
+
+    .category-card:hover {
+      transform: translateY(-6px);
+      box-shadow: var(--shadow-lg);
+      border-color: var(--blue);
+    }
+
+    .category-card:hover::after {
+      opacity: 0.12;
+      transform: translate(20%, 20%) scale(1.3);
+    }
+
+    .cat-icon-wrap {
+      width: 56px; height: 56px;
+      border-radius: var(--radius-md);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 28px;
+      margin-bottom: 20px;
+    }
+
+    .cat-icon-wrap.orange { background: rgba(244,101,62,0.1); }
+    .cat-icon-wrap.blue   { background: rgba(126,167,233,0.15); }
+    .cat-icon-wrap.navy   { background: rgba(16,31,82,0.07); }
+
+    .category-card h3 {
+      font-family: var(--font-heading);
+      font-weight: 500;
+      font-size: 19px;
+      color: var(--navy);
+      margin-bottom: 10px;
+    }
+
+    .category-card > p {
+      font-size: 14px;
+      color: var(--gray-600);
+      line-height: 1.65;
+      margin-bottom: 22px;
+    }
+
+    .cat-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+      margin-bottom: 24px;
+    }
+
+    .cat-tag {
+      font-size: 12px;
+      font-weight: 400;
+      color: var(--gray-600);
+      background: var(--gray-100);
+      border: 1px solid var(--gray-200);
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+
+    .cat-link {
+      font-family: var(--font-ui);
+      font-weight: 700;
+      font-size: 14px;
+      color: var(--navy);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      transition: color 0.2s, gap 0.2s;
+    }
+
+    .cat-link:hover { color: var(--orange); gap: 10px; }
+
+    /* ═══════════════════════════════════════════
+       8. NEWSLETTER SECTION
+    ═══════════════════════════════════════════ */
+    .newsletter-section {
+      background: linear-gradient(135deg, var(--navy) 0%, #162b6e 100%);
+      padding: var(--section-pad) 24px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .newsletter-section::before {
+      content: '';
+      position: absolute;
+      top: 50%; left: 50%;
+      transform: translate(-50%, -50%);
+      width: 800px; height: 400px;
+      background: radial-gradient(ellipse, rgba(126,167,233,0.12) 0%, transparent 70%);
+      pointer-events: none;
+    }
+
+    .newsletter-inner {
+      max-width: 640px;
+      margin: 0 auto;
+      text-align: center;
+      position: relative;
+      z-index: 1;
+    }
+
+    .newsletter-inner h2 {
+      font-size: clamp(24px, 3vw, 36px);
+      color: var(--white);
+      margin-bottom: 14px;
+    }
+
+    .newsletter-inner p {
+      color: rgba(218,239,254,0.75);
+      font-size: 16px;
+      margin-bottom: 36px;
+      line-height: 1.65;
+    }
+
+    .newsletter-form {
+      display: flex;
+      gap: 12px;
+      max-width: 480px;
+      margin: 0 auto 16px;
+    }
+
+    .newsletter-form input[type="email"] {
+      flex: 1;
+      padding: 14px 18px;
+      border-radius: var(--radius-sm);
+      border: 2px solid rgba(126,167,233,0.3);
+      background: rgba(255,255,255,0.08);
+      color: var(--white);
+      font-family: var(--font-ui);
+      font-size: 15px;
+      outline: none;
+      transition: border-color 0.2s, background 0.2s;
+    }
+
+    .newsletter-form input[type="email"]::placeholder { color: rgba(218,239,254,0.45); }
+    .newsletter-form input[type="email"]:focus {
+      border-color: var(--blue);
+      background: rgba(255,255,255,0.12);
+    }
+
+    .newsletter-privacy {
+      font-size: 12px;
+      color: rgba(218,239,254,0.45);
+    }
+
+    /* ═══════════════════════════════════════════
+       9. TESTIMONIALS
+    ═══════════════════════════════════════════ */
+    .testimonials-section { background: var(--off-white); }
+
+    .testimonials-header {
+      text-align: center;
+      margin-bottom: 52px;
+    }
+
+    .testimonials-header h2 {
+      font-size: clamp(26px, 3.5vw, 36px);
+      color: var(--navy);
+      margin-bottom: 12px;
+    }
+
+    .testimonials-header p { color: var(--gray-600); font-size: 16px; }
+
+    .testimonials-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .testimonial-card {
+      background: var(--white);
+      border: 1px solid var(--gray-200);
+      border-radius: var(--radius-md);
+      padding: 28px;
+      transition: transform 0.22s, box-shadow 0.22s;
+    }
+
+    .testimonial-card:hover {
+      transform: translateY(-3px);
+      box-shadow: var(--shadow-md);
+    }
+
+    .testimonial-stars { color: #f59e0b; font-size: 14px; margin-bottom: 14px; }
+
+    .testimonial-text {
+      font-size: 15px;
+      color: var(--gray-600);
+      line-height: 1.7;
+      margin-bottom: 22px;
+      font-style: italic;
+    }
+
+    .testimonial-author {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .author-avatar {
+      width: 42px; height: 42px;
+      border-radius: 50%;
+      background: var(--navy);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--font-heading);
+      font-weight: 700;
+      font-size: 15px;
+      color: var(--ice);
+      flex-shrink: 0;
+    }
+
+    .author-name {
+      font-family: var(--font-heading);
+      font-weight: 500;
+      font-size: 15px;
+      color: var(--navy);
+    }
+
+    .author-role { font-size: 13px; color: var(--gray-400); }
+
+    /* ═══════════════════════════════════════════
+       10. BLOG ARTICLES PREVIEW
+    ═══════════════════════════════════════════ */
+    .blog-section { background: var(--white); }
+
+    .blog-header {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      margin-bottom: 48px;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    .blog-header-left h2 {
+      font-size: clamp(26px, 3.5vw, 36px);
+      color: var(--navy);
+    }
+
+    .blog-header-left p {
+      font-size: 16px;
+      color: var(--gray-600);
+      margin-top: 8px;
+    }
+
+    .blog-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 28px;
+    }
+
+    /* ── BLOG ARTICLE ── */
+    .blog-card {
+      border: 1px solid var(--gray-200);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      background: var(--white);
+      transition: transform 0.22s, box-shadow 0.22s;
+    }
+
+    .blog-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-lg);
+    }
+
+    .blog-thumb {
+      height: 180px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 48px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .blog-thumb.bg-1 { background: linear-gradient(135deg, #daeffe, #7ea7e9); }
+    .blog-thumb.bg-2 { background: linear-gradient(135deg, #f1e8c1, #f4653e40); }
+    .blog-thumb.bg-3 { background: linear-gradient(135deg, #101f5215, #101f5235); }
+
+    .blog-card-body { padding: 22px 24px 24px; }
+
+    .blog-cat-badge {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--orange);
+      background: rgba(244,101,62,0.08);
+      border: 1px solid rgba(244,101,62,0.2);
+      padding: 3px 10px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+
+    .blog-card h3 {
+      font-family: var(--font-heading);
+      font-weight: 500;
+      font-size: 16px;
+      color: var(--navy);
+      line-height: 1.4;
+      margin-bottom: 10px;
+      transition: color 0.2s;
+    }
+
+    .blog-card:hover h3 { color: var(--orange); }
+
+    .blog-card p {
+      font-size: 14px;
+      color: var(--gray-600);
+      line-height: 1.6;
+      margin-bottom: 16px;
+    }
+
+    .blog-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 12px;
+      color: var(--gray-400);
+      border-top: 1px solid var(--gray-100);
+      padding-top: 14px;
+    }
+
+    .blog-meta-left { display: flex; align-items: center; gap: 8px; }
+
+    .blog-read-time {
+      background: var(--gray-100);
+      border-radius: 999px;
+      padding: 3px 9px;
+    }
+
+    /* ═══════════════════════════════════════════
+       11. FAQ SECTION
+    ═══════════════════════════════════════════ */
+    .faq-section { background: var(--off-white); }
+
+    .faq-wrapper { max-width: 780px; margin: 0 auto; }
+
+    .faq-header {
+      text-align: center;
+      margin-bottom: 52px;
+    }
+
+    .faq-header h2 {
+      font-size: clamp(26px, 3.5vw, 36px);
+      color: var(--navy);
+      margin-bottom: 12px;
+    }
+
+    .faq-header p { color: var(--gray-600); font-size: 16px; }
+
+    .faq-list { display: flex; flex-direction: column; gap: 12px; }
+
+    .faq-item {
+      background: var(--white);
+      border: 1px solid var(--gray-200);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+    }
+
+    /* CSS-only accordion via :target / checkbox hack */
+    .faq-item input[type="checkbox"] { display: none; }
+
+    .faq-label {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 20px 24px;
+      cursor: pointer;
+      font-family: var(--font-heading);
+      font-weight: 500;
+      font-size: 15px;
+      color: var(--navy);
+      user-select: none;
+      transition: background 0.2s;
+    }
+
+    .faq-label:hover { background: var(--gray-100); }
+
+    .faq-label::after {
+      content: '+';
+      font-size: 22px;
+      font-weight: 300;
+      color: var(--gray-400);
+      transition: transform 0.25s;
+      flex-shrink: 0;
+    }
+
+    .faq-item input:checked + .faq-label::after {
+      transform: rotate(45deg);
+      color: var(--orange);
+    }
+
+    .faq-body {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.35s ease;
+    }
+
+    .faq-item input:checked ~ .faq-body {
+      max-height: 300px;
+    }
+
+    .faq-body p {
+      padding: 0 24px 22px;
+      font-size: 15px;
+      color: var(--gray-600);
+      line-height: 1.7;
+      border-top: 1px solid var(--gray-100);
+      padding-top: 16px;
+    }
+
+    /* ═══════════════════════════════════════════
+       12. FINAL CTA SECTION
+    ═══════════════════════════════════════════ */
+    .final-cta-section {
+      background: linear-gradient(155deg, var(--navy) 0%, #0f2460 60%, #1e3a8a 100%);
+      padding: 120px 24px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .final-cta-section::before {
+      content: '';
+      position: absolute;
+      top: 50%; left: 50%;
+      transform: translate(-50%, -50%);
+      width: 1000px; height: 600px;
+      background: radial-gradient(ellipse, rgba(126,167,233,0.15) 0%, transparent 65%);
+      pointer-events: none;
+    }
+
+    .final-cta-section .section-label {
+      background: rgba(218,239,254,0.1);
+      border-color: rgba(126,167,233,0.3);
+      color: var(--ice);
+    }
+
+    .final-cta-section h2 {
+      font-size: clamp(28px, 4vw, 50px);
+      color: var(--white);
+      margin-bottom: 20px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .final-cta-section h2 .accent { color: var(--blue); }
+
+    .final-cta-section > .container > p {
+      font-size: 18px;
+      color: rgba(218,239,254,0.75);
+      margin-bottom: 44px;
+      max-width: 520px;
+      margin-left: auto;
+      margin-right: auto;
+      position: relative;
+      z-index: 1;
+    }
+
+    .final-cta-group {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 16px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .final-cta-note {
+      font-size: 13px;
+      color: rgba(218,239,254,0.45);
+      margin-top: 20px;
+      position: relative;
+      z-index: 1;
+    }
+
+    /* ═══════════════════════════════════════════
+       13. FOOTER
+       Edit links, social links, and columns below
+    ═══════════════════════════════════════════ */
+    .footer {
+      background: var(--dark);
+      color: rgba(218,239,254,0.6);
+      padding: 72px 24px 0;
+    }
+
+    .footer-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .footer-top {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr 1fr;
+      gap: 48px;
+      padding-bottom: 56px;
+      border-bottom: 1px solid rgba(126,167,233,0.12);
+    }
+
+    .footer-brand {}
+
+    /* FOOTER LOGO HERE */
+    .footer-logo {
+      font-family: var(--font-heading);
+      font-weight: 800;
+      font-size: 20px;
+      color: var(--white);
+      letter-spacing: -0.04em;
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      margin-bottom: 16px;
+    }
+
+    .footer-logo .logo-icon {
+      width: 30px; height: 30px;
+      background: var(--blue);
+      border-radius: 7px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .footer-brand p {
+      font-size: 14px;
+      line-height: 1.7;
+      max-width: 280px;
+      margin-bottom: 24px;
+    }
+
+    .footer-social {
+      display: flex;
+      gap: 10px;
+    }
+
+    .social-link {
+      width: 36px; height: 36px;
+      border-radius: 8px;
+      border: 1px solid rgba(126,167,233,0.2);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 15px;
+      color: rgba(218,239,254,0.5);
+      transition: background 0.2s, border-color 0.2s, color 0.2s;
+    }
+
+    .social-link:hover {
+      background: rgba(126,167,233,0.15);
+      border-color: var(--blue);
+      color: var(--white);
+    }
+
+    .footer-col h4 {
+      font-family: var(--font-heading);
+      font-weight: 500;
+      font-size: 14px;
+      color: var(--white);
+      margin-bottom: 18px;
+      letter-spacing: 0.02em;
+    }
+
+    /* FOOTER LINKS — change hrefs and labels */
+    .footer-col ul { display: flex; flex-direction: column; gap: 10px; }
+
+    .footer-col ul li a {
+      font-size: 14px;
+      color: rgba(218,239,254,0.55);
+      transition: color 0.2s;
+    }
+
+    .footer-col ul li a:hover { color: var(--white); }
+
+    .footer-bottom {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 24px 0;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+
+    .footer-bottom p { font-size: 13px; }
+
+    .footer-legal {
+      display: flex;
+      gap: 20px;
+    }
+
+    .footer-legal a {
+      font-size: 13px;
+      color: rgba(218,239,254,0.45);
+      transition: color 0.2s;
+    }
+
+    .footer-legal a:hover { color: var(--white); }
+
+    .affiliate-disclaimer {
+      background: rgba(126,167,233,0.07);
+      border-top: 1px solid rgba(126,167,233,0.1);
+      padding: 16px 0;
+      margin-top: 0;
+    }
+
+    .affiliate-disclaimer p {
+      font-size: 12px;
+      color: rgba(218,239,254,0.3);
+      text-align: center;
+      line-height: 1.6;
+    }
+
+    /* ═══════════════════════════════════════════
+       RESPONSIVE
+    ═══════════════════════════════════════════ */
+    @media (max-width: 1024px) {
+      .hero-inner { grid-template-columns: 1fr; gap: 48px; }
+      .hero-visual { display: none; }
+      .categories-grid { grid-template-columns: 1fr 1fr; }
+      .testimonials-grid { grid-template-columns: 1fr 1fr; }
+      .blog-grid { grid-template-columns: 1fr 1fr; }
+      .footer-top { grid-template-columns: 1fr 1fr; gap: 36px; }
+    }
+
+    @media (max-width: 768px) {
+      :root { --section-pad: 64px; }
+      .navbar-links { display: none; }
+      .categories-grid { grid-template-columns: 1fr; }
+      .tools-grid { grid-template-columns: 1fr; }
+      .testimonials-grid { grid-template-columns: 1fr; }
+      .blog-grid { grid-template-columns: 1fr; }
+      .newsletter-form { flex-direction: column; }
+      .footer-top { grid-template-columns: 1fr; }
+      .footer-bottom { flex-direction: column; text-align: center; }
+      .tools-header { flex-direction: column; align-items: flex-start; }
+      .blog-header { flex-direction: column; align-items: flex-start; }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- ════════════════════════════════════════════════
+       1. ANNOUNCEMENT BAR
+       Change the text and link URL here
+  ════════════════════════════════════════════════ -->
+  <div class="announcement-bar" role="banner">
+    <strong>🚀 New:</strong> Our 2025 roundup of the best AI writing tools is live.
+    <!-- ANNOUNCEMENT LINK -->
+    <a href="/best-ai-writing-tools" aria-label="Read the 2025 AI writing tools roundup">Read the full comparison →</a>
+  </div>
+
+  <!-- ════════════════════════════════════════════════
+       2. STICKY NAVBAR
+       Change nav links, logo name, and CTA button
+  ════════════════════════════════════════════════ -->
+  <header class="navbar" role="banner">
+    <nav class="navbar-inner" aria-label="Main navigation">
+
+      <!-- LOGO HERE — replace text or add an <img> tag -->
+      <a href="/" class="navbar-logo" aria-label="StackSphere home">
+        <span class="logo-icon" aria-hidden="true">
+          <svg viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="2" y="2" width="5" height="5" rx="1.5" fill="#7ea7e9"/>
+            <rect x="11" y="2" width="5" height="5" rx="1.5" fill="#f4653e"/>
+            <rect x="2" y="11" width="5" height="5" rx="1.5" fill="#daeffe"/>
+            <rect x="11" y="11" width="5" height="5" rx="1.5" fill="#7ea7e9"/>
+          </svg>
+        </span>
+        StackSphere
+      </a>
+
+      <!-- NAVIGATION LINKS — change href and label for each -->
+      <ul class="navbar-links" role="list">
+        <li><a href="/reviews">Reviews</a></li>
+        <li><a href="/comparisons">Comparisons</a></li>
+        <li><a href="/ai-tools">AI Tools</a></li>
+        <li><a href="/guides">Guides</a></li>
+        <li><a href="/blog">Blog</a></li>
+      </ul>
+
+      <div class="navbar-cta">
+        <a href="/newsletter" class="btn-secondary" style="padding:9px 18px;font-size:13px;">Newsletter</a>
+        <!-- CTA BUTTON -->
+        <a href="/best-tools" class="btn-primary" aria-label="See top-rated AI tools">
+          Top Tools ↗
+        </a>
+      </div>
+
+    </nav>
+  </header>
+
+  <!-- ════════════════════════════════════════════════
+       3. HERO SECTION
+       Change heading, subtext, and CTA buttons
+  ════════════════════════════════════════════════ -->
+  <section class="hero" aria-labelledby="hero-heading">
+    <div class="hero-inner">
+
+      <div class="hero-content">
+        <div class="hero-eyebrow">
+          <span class="live-dot" aria-hidden="true"></span>
+          2025 Edition — Trusted by 40,000+ readers
+        </div>
+
+        <!-- H1 MAIN HEADING — change to match your brand voice -->
+        <h1 class="hero-heading" id="hero-heading">
+          Find the <span class="accent">Right AI Tools</span><br>
+          <span class="highlight">Without the Noise.</span>
+        </h1>
+
+        <!-- HERO SUBTEXT -->
+        <p class="hero-subtext">
+          Honest reviews, side-by-side comparisons, and beginner-friendly guides
+          to the best AI &amp; SaaS tools — so you can build smarter and move faster.
+        </p>
+
+        <!-- CTA BUTTON GROUP -->
+        <div class="hero-cta-group">
+          <!-- CTA BUTTON — Primary -->
+          <a href="/best-ai-tools" class="btn-primary" aria-label="Browse top-rated AI tools">
+            Browse Top Tools &nbsp;→
+          </a>
+          <!-- CTA BUTTON — Secondary -->
+          <a href="/comparisons" class="btn-ghost">
+            Compare Tools
+          </a>
+        </div>
+
+        <div class="hero-social-proof" aria-label="Reader count">
+          <div class="hero-avatars" aria-hidden="true">
+            <span>JR</span><span>AM</span><span>TK</span><span>SB</span>
+          </div>
+          <p><strong>40,000+</strong> builders & marketers trust us monthly</p>
+        </div>
+      </div>
+
+      <!-- HERO VISUAL — tool showcase card -->
+      <aside class="hero-visual" aria-label="Featured AI tools preview">
+        <div class="hero-card">
+          <div class="hero-card-title">
+            <span class="dot" aria-hidden="true"></span>
+            Top Rated This Month
+          </div>
+          <ul class="hero-tool-list" role="list">
+            <!-- TOOL CARD (hero preview) — replace each item as needed -->
+            <li class="hero-tool-item">
+              <div class="hero-tool-left">
+                <div class="hero-tool-icon" style="background:#f0f4ff;" aria-hidden="true">🤖</div>
+                <div>
+                  <div class="hero-tool-name">ChatGPT Plus</div>
+                  <div class="hero-tool-cat">AI Writing &amp; Chat</div>
+                </div>
+              </div>
+              <span class="hero-tool-badge green">★ 4.9</span>
+            </li>
+            <li class="hero-tool-item">
+              <div class="hero-tool-left">
+                <div class="hero-tool-icon" style="background:#fff5f0;" aria-hidden="true">✍️</div>
+                <div>
+                  <div class="hero-tool-name">Jasper AI</div>
+                  <div class="hero-tool-cat">Content Creation</div>
+                </div>
+              </div>
+              <span class="hero-tool-badge">★ 4.7</span>
+            </li>
+            <li class="hero-tool-item">
+              <div class="hero-tool-left">
+                <div class="hero-tool-icon" style="background:#f0fff4;" aria-hidden="true">🔍</div>
+                <div>
+                  <div class="hero-tool-name">Surfer SEO</div>
+                  <div class="hero-tool-cat">SEO &amp; Content</div>
+                </div>
+              </div>
+              <span class="hero-tool-badge green">★ 4.8</span>
+            </li>
+            <li class="hero-tool-item">
+              <div class="hero-tool-left">
+                <div class="hero-tool-icon" style="background:#faf5ff;" aria-hidden="true">🎨</div>
+                <div>
+                  <div class="hero-tool-name">Midjourney</div>
+                  <div class="hero-tool-cat">AI Image Generation</div>
+                </div>
+              </div>
+              <span class="hero-tool-badge">★ 4.8</span>
+            </li>
+          </ul>
+        </div>
+      </aside>
+
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════════════
+       4. TRUST BADGES
+       Add/remove trust items as needed
+  ════════════════════════════════════════════════ -->
+  <section class="trust-bar" aria-label="Trust indicators">
+    <div class="trust-bar-inner">
+
+      <div class="trust-item">
+        <div class="trust-icon" aria-hidden="true">✅</div>
+        <div><strong>100% Independent</strong><br>No paid placements</div>
+      </div>
+
+      <div class="trust-item">
+        <div class="trust-icon" aria-hidden="true">🔬</div>
+        <div><strong>Hands-on Testing</strong><br>Every tool reviewed live</div>
+      </div>
+
+      <div class="trust-item">
+        <div class="trust-icon" aria-hidden="true">📊</div>
+        <div><strong>200+ Tools Reviewed</strong><br>Since 2022</div>
+      </div>
+
+      <div class="trust-item">
+        <div class="trust-icon" aria-hidden="true">👥</div>
+        <div><strong>40,000+ Readers</strong><br>Trust our picks monthly</div>
+      </div>
+
+      <div class="trust-item">
+        <div class="trust-icon" aria-hidden="true">🔄</div>
+        <div><strong>Updated Regularly</strong><br>Prices &amp; features verified</div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════════════
+       5. FEATURED AI TOOLS CARDS
+       Change tool name, description, rating, pricing, tag, and affiliate link
+  ════════════════════════════════════════════════ -->
+  <section class="tools-section section" aria-labelledby="tools-heading">
+    <div class="container">
+
+      <div class="tools-header">
+        <div class="tools-header-left">
+          <div class="section-label" aria-hidden="true"><span class="dot"></span>Featured Tools</div>
+          <h2 id="tools-heading">Our Top-Rated AI &amp; SaaS Tools</h2>
+          <p>Tested, rated, and reviewed by our editorial team. Only the best make the list.</p>
+        </div>
+        <a href="/all-tools" class="btn-secondary" aria-label="View all reviewed tools">View All Tools →</a>
+      </div>
+
+      <div class="tools-grid" role="list">
+
+        <!-- TOOL CARD 1 — Change all fields for your first affiliate tool -->
+        <article class="tool-card" role="listitem">
+          <div class="tool-card-top">
+            <div class="tool-logo" aria-label="ChatGPT logo">🤖</div>
+            <span class="tool-tag featured">Featured</span>
+          </div>
+          <h3>ChatGPT Plus</h3>
+          <p>The world's most powerful AI assistant for writing, coding, research, and automation tasks.</p>
+          <div class="tool-rating" aria-label="Rating: 4.9 out of 5">
+            <span class="stars" aria-hidden="true">★★★★★</span>
+            <span class="rating-score">4.9</span>
+            <span class="rating-count">(2,847 reviews)</span>
+          </div>
+          <p class="tool-pricing">Starting at <strong>$20/month</strong> · Free plan available</p>
+          <div class="tool-card-footer">
+            <!-- AFFILIATE LINK — replace with your affiliate URL -->
+            <a href="https://chat.openai.com" target="_blank" rel="noopener sponsored" class="try-link" aria-label="Try ChatGPT Plus">Try It Free →</a>
+            <a href="/chatgpt-review" class="review-link" aria-label="Read our ChatGPT review">Read Review</a>
+          </div>
+        </article>
+
+        <!-- TOOL CARD 2 -->
+        <article class="tool-card" role="listitem">
+          <div class="tool-card-top">
+            <div class="tool-logo" aria-label="Jasper AI logo">✍️</div>
+            <span class="tool-tag popular">Popular</span>
+          </div>
+          <h3>Jasper AI</h3>
+          <p>Purpose-built AI for marketing teams. Generates blog posts, ads, emails, and social content at scale.</p>
+          <div class="tool-rating" aria-label="Rating: 4.7 out of 5">
+            <span class="stars" aria-hidden="true">★★★★★</span>
+            <span class="rating-score">4.7</span>
+            <span class="rating-count">(1,203 reviews)</span>
+          </div>
+          <p class="tool-pricing">Starting at <strong>$39/month</strong> · 7-day free trial</p>
+          <div class="tool-card-footer">
+            <!-- AFFILIATE LINK -->
+            <a href="https://jasper.ai" target="_blank" rel="noopener sponsored" class="try-link" aria-label="Try Jasper AI">Try It Free →</a>
+            <a href="/jasper-review" class="review-link" aria-label="Read our Jasper AI review">Read Review</a>
+          </div>
+        </article>
+
+        <!-- TOOL CARD 3 -->
+        <article class="tool-card" role="listitem">
+          <div class="tool-card-top">
+            <div class="tool-logo" aria-label="Notion AI logo">📝</div>
+            <span class="tool-tag new">New Review</span>
+          </div>
+          <h3>Notion AI</h3>
+          <p>Your all-in-one workspace with built-in AI to summarize, draft, and organize everything in one place.</p>
+          <div class="tool-rating" aria-label="Rating: 4.6 out of 5">
+            <span class="stars" aria-hidden="true">★★★★☆</span>
+            <span class="rating-score">4.6</span>
+            <span class="rating-count">(984 reviews)</span>
+          </div>
+          <p class="tool-pricing">Starting at <strong>$8/month</strong> · Free plan available</p>
+          <div class="tool-card-footer">
+            <!-- AFFILIATE LINK -->
+            <a href="https://notion.so" target="_blank" rel="noopener sponsored" class="try-link" aria-label="Try Notion AI">Try It Free →</a>
+            <a href="/notion-ai-review" class="review-link" aria-label="Read our Notion AI review">Read Review</a>
+          </div>
+        </article>
+
+        <!-- TOOL CARD 4 -->
+        <article class="tool-card" role="listitem">
+          <div class="tool-card-top">
+            <div class="tool-logo" aria-label="Surfer SEO logo">🔍</div>
+            <span class="tool-tag featured">Featured</span>
+          </div>
+          <h3>Surfer SEO</h3>
+          <p>Data-driven SEO optimization that tells you exactly what to write to rank on page one of Google.</p>
+          <div class="tool-rating" aria-label="Rating: 4.8 out of 5">
+            <span class="stars" aria-hidden="true">★★★★★</span>
+            <span class="rating-score">4.8</span>
+            <span class="rating-count">(1,657 reviews)</span>
+          </div>
+          <p class="tool-pricing">Starting at <strong>$89/month</strong> · No free plan</p>
+          <div class="tool-card-footer">
+            <!-- AFFILIATE LINK -->
+            <a href="https://surferseo.com" target="_blank" rel="noopener sponsored" class="try-link" aria-label="Try Surfer SEO">Get Started →</a>
+            <a href="/surfer-seo-review" class="review-link" aria-label="Read our Surfer SEO review">Read Review</a>
+          </div>
+        </article>
+
+        <!-- TOOL CARD 5 -->
+        <article class="tool-card" role="listitem">
+          <div class="tool-card-top">
+            <div class="tool-logo" aria-label="Midjourney logo">🎨</div>
+            <span class="tool-tag popular">Popular</span>
+          </div>
+          <h3>Midjourney</h3>
+          <p>The gold standard for AI-generated images. Create stunning visuals from simple text prompts.</p>
+          <div class="tool-rating" aria-label="Rating: 4.8 out of 5">
+            <span class="stars" aria-hidden="true">★★★★★</span>
+            <span class="rating-score">4.8</span>
+            <span class="rating-count">(3,102 reviews)</span>
+          </div>
+          <p class="tool-pricing">Starting at <strong>$10/month</strong> · No free plan</p>
+          <div class="tool-card-footer">
+            <!-- AFFILIATE LINK -->
+            <a href="https://midjourney.com" target="_blank" rel="noopener sponsored" class="try-link" aria-label="Try Midjourney">Get Started →</a>
+            <a href="/midjourney-review" class="review-link" aria-label="Read our Midjourney review">Read Review</a>
+          </div>
+        </article>
+
+        <!-- TOOL CARD 6 -->
+        <article class="tool-card" role="listitem">
+          <div class="tool-card-top">
+            <div class="tool-logo" aria-label="Make logo">⚙️</div>
+            <span class="tool-tag new">New Review</span>
+          </div>
+          <h3>Make (Integromat)</h3>
+          <p>Visual automation platform to connect your apps and automate workflows — no code required.</p>
+          <div class="tool-rating" aria-label="Rating: 4.5 out of 5">
+            <span class="stars" aria-hidden="true">★★★★☆</span>
+            <span class="rating-score">4.5</span>
+            <span class="rating-count">(721 reviews)</span>
+          </div>
+          <p class="tool-pricing">Starting at <strong>$9/month</strong> · Free plan available</p>
+          <div class="tool-card-footer">
+            <!-- AFFILIATE LINK -->
+            <a href="https://make.com" target="_blank" rel="noopener sponsored" class="try-link" aria-label="Try Make">Try It Free →</a>
+            <a href="/make-review" class="review-link" aria-label="Read our Make review">Read Review</a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════════════
+       6. SAAS COMPARISON TABLE
+       Edit tool rows, features, and pricing columns
+  ════════════════════════════════════════════════ -->
+  <section class="comparison-section section" aria-labelledby="comparison-heading">
+    <div class="container">
+      <div class="comparison-wrapper">
+
+        <div class="comparison-heading">
+          <div class="section-label" aria-hidden="true"><span class="dot"></span>Comparisons</div>
+          <h2 id="comparison-heading">AI Writing Tools — Side-by-Side</h2>
+          <p>We tested each tool so you don't have to. Here's the honest breakdown.</p>
+        </div>
+
+        <div class="comparison-table-wrap">
+          <table class="comparison-table" role="table" aria-label="AI writing tools comparison">
+            <thead>
+              <tr>
+                <th scope="col">Tool</th>
+                <th scope="col">Free Plan</th>
+                <th scope="col">Long-form</th>
+                <th scope="col">SEO Mode</th>
+                <th scope="col">Price/mo</th>
+                <th scope="col">Our Score</th>
+              </tr>
+            </thead>
+            <tbody>
+              <!-- COMPARISON ROW — Winner row gets class "winner-row" -->
+              <tr class="winner-row">
+                <td>
+                  <div class="tool-name-cell">
+                    <span class="emoji" aria-hidden="true">✍️</span>
+                    Jasper AI
+                    <span class="winner-badge">🏆 Best</span>
+                  </div>
+                </td>
+                <td><span class="cross" aria-label="No">✗</span></td>
+                <td><span class="check" aria-label="Yes">✓</span></td>
+                <td><span class="check" aria-label="Yes">✓</span></td>
+                <td class="price-cell">$39</td>
+                <td><strong>9.4/10</strong></td>
+              </tr>
+              <!-- COMPARISON ROW -->
+              <tr>
+                <td>
+                  <div class="tool-name-cell">
+                    <span class="emoji" aria-hidden="true">🤖</span>
+                    ChatGPT Plus
+                  </div>
+                </td>
+                <td><span class="check" aria-label="Yes">✓</span></td>
+                <td><span class="check" aria-label="Yes">✓</span></td>
+                <td><span class="partial" aria-label="Partial">◑</span></td>
+                <td class="price-cell">$20</td>
+                <td><strong>9.2/10</strong></td>
+              </tr>
+              <!-- COMPARISON ROW -->
+              <tr>
+                <td>
+                  <div class="tool-name-cell">
+                    <span class="emoji" aria-hidden="true">📝</span>
+                    Copy.ai
+                  </div>
+                </td>
+                <td><span class="check" aria-label="Yes">✓</span></td>
+                <td><span class="partial" aria-label="Partial">◑</span></td>
+                <td><span class="cross" aria-label="No">✗</span></td>
+                <td class="price-cell price-free">Free</td>
+                <td><strong>8.1/10</strong></td>
+              </tr>
+              <!-- COMPARISON ROW -->
+              <tr>
+                <td>
+                  <div class="tool-name-cell">
+                    <span class="emoji" aria-hidden="true">🖊️</span>
+                    Writesonic
+                  </div>
+                </td>
+                <td><span class="check" aria-label="Yes">✓</span></td>
+                <td><span class="check" aria-label="Yes">✓</span></td>
+                <td><span class="partial" aria-label="Partial">◑</span></td>
+                <td class="price-cell">$16</td>
+                <td><strong>8.7/10</strong></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="comparison-cta">
+          <!-- CTA BUTTON -->
+          <a href="/ai-writing-tools-comparison" class="btn-primary" aria-label="Read our full AI writing tools comparison">
+            Read Full Comparison →
+          </a>
+          <p>Updated May 2025 · Tested by our editorial team</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════════════
+       7. CATEGORIES SECTION
+       3 categories — edit title, description, tags, and link
+  ════════════════════════════════════════════════ -->
+  <section class="categories-section section" aria-labelledby="categories-heading">
+    <div class="container">
+
+      <div class="categories-header">
+        <div class="section-label" aria-hidden="true"><span class="dot"></span>Browse by Topic</div>
+        <h2 id="categories-heading">Explore Our Content Categories</h2>
+        <p>Whether you're a beginner or a power user, we have content built for your level.</p>
+      </div>
+
+      <div class="categories-grid" role="list">
+
+        <!-- CATEGORY CARD 1 — Comparisons & Reviews -->
+        <article class="category-card cat-1" role="listitem">
+          <div class="cat-icon-wrap orange" aria-hidden="true">⚖️</div>
+          <h3>Comparisons &amp; Reviews</h3>
+          <p>Honest, in-depth tool reviews and head-to-head comparisons to help you choose the right software.</p>
+          <div class="cat-tags" aria-label="Topics covered">
+            <span class="cat-tag">Best AI tools</span>
+            <span class="cat-tag">SaaS reviews</span>
+            <span class="cat-tag">Pros &amp; cons</span>
+            <span class="cat-tag">Pricing</span>
+            <span class="cat-tag">Alternatives</span>
+          </div>
+          <a href="/comparisons" class="cat-link" aria-label="Browse Comparisons and Reviews articles">Browse articles →</a>
+        </article>
+
+        <!-- CATEGORY CARD 2 — AI & SaaS Basics -->
+        <article class="category-card cat-2" role="listitem">
+          <div class="cat-icon-wrap blue" aria-hidden="true">🧠</div>
+          <h3>AI &amp; SaaS Basics</h3>
+          <p>Beginner-friendly guides that demystify AI and SaaS tools — no tech background required.</p>
+          <div class="cat-tags" aria-label="Topics covered">
+            <span class="cat-tag">Beginner guides</span>
+            <span class="cat-tag">AI explained</span>
+            <span class="cat-tag">Fundamentals</span>
+            <span class="cat-tag">Productivity</span>
+            <span class="cat-tag">Automation</span>
+          </div>
+          <a href="/basics" class="cat-link" aria-label="Browse AI and SaaS Basics articles">Browse articles →</a>
+        </article>
+
+        <!-- CATEGORY CARD 3 — Guides & Tutorials -->
+        <article class="category-card cat-3" role="listitem">
+          <div class="cat-icon-wrap navy" aria-hidden="true">📖</div>
+          <h3>Guides &amp; Tutorials</h3>
+          <p>Step-by-step walkthroughs and practical tutorials to help you get the most out of every tool.</p>
+          <div class="cat-tags" aria-label="Topics covered">
+            <span class="cat-tag">Tutorials</span>
+            <span class="cat-tag">How-to</span>
+            <span class="cat-tag">Setup guides</span>
+            <span class="cat-tag">Workflows</span>
+            <span class="cat-tag">Use cases</span>
+          </div>
+          <a href="/guides" class="cat-link" aria-label="Browse Guides and Tutorials articles">Browse articles →</a>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════════════
+       8. NEWSLETTER SECTION
+       Change heading, copy, and button text
+  ════════════════════════════════════════════════ -->
+  <section class="newsletter-section" aria-labelledby="newsletter-heading">
+    <div class="newsletter-inner">
+      <div class="section-label" style="color:var(--ice);border-color:rgba(126,167,233,0.3);background:rgba(218,239,254,0.1);" aria-hidden="true">
+        <span class="dot"></span>Free Weekly Digest
+      </div>
+      <h2 id="newsletter-heading">Stay Ahead of the AI Curve</h2>
+      <p>
+        Every week: the best new AI tools, honest reviews, and exclusive deals
+        — delivered to your inbox. Join 12,000+ subscribers.
+      </p>
+
+      <!-- NEWSLETTER FORM — connect to your email provider (Mailchimp, ConvertKit, etc.) -->
+      <div class="newsletter-form" role="form" aria-label="Newsletter signup">
+        <label for="email-input" class="sr-only" style="position:absolute;clip:rect(0,0,0,0)">Email address</label>
+        <input
+          type="email"
+          id="email-input"
+          name="email"
+          placeholder="your@email.com"
+          autocomplete="email"
+          aria-label="Enter your email address"
+        />
+        <!-- CTA BUTTON -->
+        <button class="btn-primary" type="button" aria-label="Subscribe to newsletter">
+          Subscribe Free
+        </button>
+      </div>
+      <p class="newsletter-privacy">No spam. Unsubscribe anytime. We respect your privacy.</p>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════════════
+       9. TESTIMONIALS
+       Change name, role, avatar initials, and quote text
+  ════════════════════════════════════════════════ -->
+  <section class="testimonials-section section" aria-labelledby="testimonials-heading">
+    <div class="container">
+
+      <div class="testimonials-header">
+        <div class="section-label" aria-hidden="true"><span class="dot"></span>What Readers Say</div>
+        <h2 id="testimonials-heading">Trusted by Builders &amp; Creators</h2>
+        <p>Real feedback from real readers who found their next favorite tool here.</p>
+      </div>
+
+      <div class="testimonials-grid" role="list">
+
+        <!-- TESTIMONIAL 1 — change quote, name, role, initials -->
+        <article class="testimonial-card" role="listitem">
+          <div class="testimonial-stars" aria-label="5 out of 5 stars">★★★★★</div>
+          <blockquote class="testimonial-text">
+            "StackSphere helped me pick Jasper over three competitors in under 10 minutes.
+            The comparison tables are genuinely the best I've seen — no fluff, just facts."
+          </blockquote>
+          <div class="testimonial-author">
+            <div class="author-avatar" aria-hidden="true">JR</div>
+            <div>
+              <div class="author-name">James R.</div>
+              <div class="author-role">Content Marketer, Chicago</div>
+            </div>
+          </div>
+        </article>
+
+        <!-- TESTIMONIAL 2 -->
+        <article class="testimonial-card" role="listitem">
+          <div class="testimonial-stars" aria-label="5 out of 5 stars">★★★★★</div>
+          <blockquote class="testimonial-text">
+            "I was completely new to AI tools and the beginner guides here made everything
+            click. I went from zero to automating my whole workflow in two weeks."
+          </blockquote>
+          <div class="testimonial-author">
+            <div class="author-avatar" aria-hidden="true">AM</div>
+            <div>
+              <div class="author-name">Aisha M.</div>
+              <div class="author-role">Solopreneur, Austin TX</div>
+            </div>
+          </div>
+        </article>
+
+        <!-- TESTIMONIAL 3 -->
+        <article class="testimonial-card" role="listitem">
+          <div class="testimonial-stars" aria-label="5 out of 5 stars">★★★★★</div>
+          <blockquote class="testimonial-text">
+            "The newsletter alone is worth it. I've discovered tools through StackSphere
+            that have genuinely saved my agency thousands in software costs every year."
+          </blockquote>
+          <div class="testimonial-author">
+            <div class="author-avatar" aria-hidden="true">TK</div>
+            <div>
+              <div class="author-name">Tyler K.</div>
+              <div class="author-role">Digital Agency Owner, NYC</div>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════════════
+       10. BLOG ARTICLES PREVIEW
+       Change title, excerpt, category, date, read time, and link for each article
+  ════════════════════════════════════════════════ -->
+  <section class="blog-section section" aria-labelledby="blog-heading">
+    <div class="container">
+
+      <div class="blog-header">
+        <div class="blog-header-left">
+          <div class="section-label" aria-hidden="true"><span class="dot"></span>Latest Articles</div>
+          <h2 id="blog-heading">Fresh from the Blog</h2>
+          <p>Our most recent reviews, guides, and AI tool breakdowns.</p>
+        </div>
+        <a href="/blog" class="btn-secondary" aria-label="View all blog articles">View All Posts →</a>
+      </div>
+
+      <div class="blog-grid" role="list">
+
+        <!-- BLOG ARTICLE 1 — change all fields -->
+        <article class="blog-card" role="listitem">
+          <div class="blog-thumb bg-1" aria-hidden="true">🤖</div>
+          <div class="blog-card-body">
+            <span class="blog-cat-badge">Comparison</span>
+            <h3>
+              <a href="/chatgpt-vs-claude" aria-label="Read: ChatGPT vs Claude 3.5: Which AI is Better in 2025?">
+                ChatGPT vs Claude 3.5: Which AI is Better in 2025?
+              </a>
+            </h3>
+            <p>We ran both models through 50+ real-world tasks. The results might surprise you.</p>
+            <div class="blog-meta">
+              <div class="blog-meta-left">
+                <span class="blog-read-time">8 min read</span>
+              </div>
+              <time datetime="2025-05-01">May 1, 2025</time>
+            </div>
+          </div>
+        </article>
+
+        <!-- BLOG ARTICLE 2 -->
+        <article class="blog-card" role="listitem">
+          <div class="blog-thumb bg-2" aria-hidden="true">📊</div>
+          <div class="blog-card-body">
+            <span class="blog-cat-badge">Guide</span>
+            <h3>
+              <a href="/best-ai-tools-solopreneurs" aria-label="Read: 7 AI Tools Every Solopreneur Needs in 2025">
+                7 AI Tools Every Solopreneur Needs in 2025
+              </a>
+            </h3>
+            <p>From content creation to invoicing — this curated list will 10x your productivity.</p>
+            <div class="blog-meta">
+              <div class="blog-meta-left">
+                <span class="blog-read-time">6 min read</span>
+              </div>
+              <time datetime="2025-04-24">Apr 24, 2025</time>
+            </div>
+          </div>
+        </article>
+
+        <!-- BLOG ARTICLE 3 -->
+        <article class="blog-card" role="listitem">
+          <div class="blog-thumb bg-3" aria-hidden="true">⚡</div>
+          <div class="blog-card-body">
+            <span class="blog-cat-badge">Tutorial</span>
+            <h3>
+              <a href="/make-automation-tutorial" aria-label="Read: How to Build Your First Automation with Make.com">
+                How to Build Your First Automation with Make.com
+              </a>
+            </h3>
+            <p>A step-by-step beginner's tutorial to automate repetitive tasks without writing a single line of code.</p>
+            <div class="blog-meta">
+              <div class="blog-meta-left">
+                <span class="blog-read-time">12 min read</span>
+              </div>
+              <time datetime="2025-04-18">Apr 18, 2025</time>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════════════
+       11. FAQ SECTION
+       Add/edit questions and answers below
+  ════════════════════════════════════════════════ -->
+  <section class="faq-section section" aria-labelledby="faq-heading">
+    <div class="container">
+      <div class="faq-wrapper">
+
+        <div class="faq-header">
+          <div class="section-label" aria-hidden="true"><span class="dot"></span>FAQ</div>
+          <h2 id="faq-heading">Frequently Asked Questions</h2>
+          <p>Everything you need to know before trusting our reviews.</p>
+        </div>
+
+        <div class="faq-list" role="list">
+
+          <!-- FAQ ITEM 1 — change question and answer -->
+          <div class="faq-item" role="listitem">
+            <input type="checkbox" id="faq1" name="faq1" />
+            <label class="faq-label" for="faq1">
+              Are your reviews paid or sponsored?
+            </label>
+            <div class="faq-body" aria-live="polite">
+              <p>
+                No. Our reviews are 100% independent and based on hands-on testing.
+                We do use affiliate links, which means we may earn a commission if you buy
+                through our links — but this never influences our ratings or recommendations.
+                We only recommend tools we'd genuinely use ourselves.
+              </p>
+            </div>
+          </div>
+
+          <!-- FAQ ITEM 2 -->
+          <div class="faq-item" role="listitem">
+            <input type="checkbox" id="faq2" name="faq2" />
+            <label class="faq-label" for="faq2">
+              How do you rate and score tools?
+            </label>
+            <div class="faq-body" aria-live="polite">
+              <p>
+                Each tool is scored across five weighted criteria: features, ease of use,
+                value for money, support quality, and real-world performance. We test every
+                tool for a minimum of two weeks before publishing a review. Scores are
+                updated when tools release major updates.
+              </p>
+            </div>
+          </div>
+
+          <!-- FAQ ITEM 3 -->
+          <div class="faq-item" role="listitem">
+            <input type="checkbox" id="faq3" name="faq3" />
+            <label class="faq-label" for="faq3">
+              How often are reviews updated?
+            </label>
+            <div class="faq-body" aria-live="polite">
+              <p>
+                We review every article at least quarterly. Pricing, feature sets, and
+                scores are updated whenever tools change significantly. You'll find a
+                "Last updated" date at the top of every review page.
+              </p>
+            </div>
+          </div>
+
+          <!-- FAQ ITEM 4 -->
+          <div class="faq-item" role="listitem">
+            <input type="checkbox" id="faq4" name="faq4" />
+            <label class="faq-label" for="faq4">
+              Can I suggest a tool for you to review?
+            </label>
+            <div class="faq-body" aria-live="polite">
+              <p>
+                Absolutely! We love community suggestions. Use our contact form or reply
+                to any of our newsletters. We prioritize tools that our readers are actively
+                using or considering. If you've built a tool, you can submit it for review
+                via our partnerships page.
+              </p>
+            </div>
+          </div>
+
+          <!-- FAQ ITEM 5 -->
+          <div class="faq-item" role="listitem">
+            <input type="checkbox" id="faq5" name="faq5" />
+            <label class="faq-label" for="faq5">
+              Is StackSphere free to use?
+            </label>
+            <div class="faq-body" aria-live="polite">
+              <p>
+                Yes, all content on StackSphere is completely free. Our newsletter is free.
+                Our comparison tools are free. We generate revenue through affiliate
+                commissions and display advertising, which keeps everything accessible
+                to you at no cost.
+              </p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════════════
+       12. FINAL CTA SECTION
+       Change heading, subtext, and button labels
+  ════════════════════════════════════════════════ -->
+  <section class="final-cta-section" aria-labelledby="final-cta-heading">
+    <div class="container">
+      <div class="section-label" style="display:inline-flex;color:var(--ice);border-color:rgba(126,167,233,0.3);background:rgba(218,239,254,0.1);" aria-hidden="true">
+        <span class="dot"></span>Get Started Today
+      </div>
+
+      <!-- FINAL CTA HEADING -->
+      <h2 id="final-cta-heading">
+        Ready to Find Your<br><span class="accent">Perfect AI Stack?</span>
+      </h2>
+
+      <p>
+        Stop wasting money on tools that don't fit. Explore our reviews and
+        find exactly what you need — for free.
+      </p>
+
+      <div class="final-cta-group">
+        <!-- CTA BUTTON — Primary -->
+        <a href="/best-ai-tools" class="btn-primary" aria-label="Browse our top-rated AI tools">
+          Browse Top Tools →
+        </a>
+        <!-- CTA BUTTON — Ghost -->
+        <a href="/newsletter" class="btn-ghost" aria-label="Join our free newsletter">
+          Join Free Newsletter
+        </a>
+      </div>
+
+      <p class="final-cta-note">No sign-up required to browse. Always free.</p>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════════════
+       13. FOOTER
+       Edit columns, links, and social icons below
+  ════════════════════════════════════════════════ -->
+  <footer class="footer" role="contentinfo">
+    <div class="footer-inner">
+
+      <div class="footer-top">
+
+        <!-- FOOTER BRAND COLUMN -->
+        <div class="footer-brand">
+          <!-- FOOTER LOGO HERE — replace with your logo -->
+          <div class="footer-logo">
+            <span class="logo-icon" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 18 18" fill="none">
+                <rect x="2" y="2" width="5" height="5" rx="1.5" fill="white"/>
+                <rect x="11" y="2" width="5" height="5" rx="1.5" fill="#f4653e"/>
+                <rect x="2" y="11" width="5" height="5" rx="1.5" fill="#daeffe"/>
+                <rect x="11" y="11" width="5" height="5" rx="1.5" fill="white"/>
+              </svg>
+            </span>
+            StackSphere
+          </div>
+          <p>Independent reviews, comparisons, and guides for the best AI &amp; SaaS tools. We help you build smarter.</p>
+
+          <!-- SOCIAL LINKS — change hrefs for your actual profiles -->
+          <div class="footer-social" aria-label="Social media links">
+            <a href="https://twitter.com/" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Follow us on Twitter">𝕏</a>
+            <a href="https://youtube.com/" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Watch us on YouTube">▶</a>
+            <a href="https://linkedin.com/" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Connect on LinkedIn">in</a>
+            <a href="https://instagram.com/" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Follow on Instagram">◎</a>
+          </div>
+        </div>
+
+        <!-- FOOTER COLUMN 2 — Content links -->
+        <nav class="footer-col" aria-label="Content categories">
+          <h4>Content</h4>
+          <ul>
+            <li><a href="/reviews">All Reviews</a></li>
+            <li><a href="/comparisons">Comparisons</a></li>
+            <li><a href="/guides">Guides</a></li>
+            <li><a href="/tutorials">Tutorials</a></li>
+            <li><a href="/ai-tools">AI Tools</a></li>
+            <li><a href="/blog">Blog</a></li>
+          </ul>
+        </nav>
+
+        <!-- FOOTER COLUMN 3 — Top Tools links -->
+        <nav class="footer-col" aria-label="Top tools">
+          <h4>Top Tools</h4>
+          <ul>
+            <li><a href="/chatgpt-review">ChatGPT Plus</a></li>
+            <li><a href="/jasper-review">Jasper AI</a></li>
+            <li><a href="/surfer-seo-review">Surfer SEO</a></li>
+            <li><a href="/notion-ai-review">Notion AI</a></li>
+            <li><a href="/midjourney-review">Midjourney</a></li>
+            <li><a href="/make-review">Make.com</a></li>
+          </ul>
+        </nav>
+
+        <!-- FOOTER COLUMN 4 — Company links -->
+        <nav class="footer-col" aria-label="Company links">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="/about">About Us</a></li>
+            <li><a href="/contact">Contact</a></li>
+            <li><a href="/newsletter">Newsletter</a></li>
+            <li><a href="/advertise">Advertise</a></li>
+            <li><a href="/privacy">Privacy Policy</a></li>
+            <li><a href="/affiliate-disclosure">Disclosure</a></li>
+          </ul>
+        </nav>
+
+      </div>
+
+      <!-- FOOTER BOTTOM BAR -->
+      <div class="footer-bottom">
+        <p>© 2025 StackSphere. All rights reserved.</p>
+        <div class="footer-legal">
+          <a href="/privacy">Privacy</a>
+          <a href="/terms">Terms</a>
+          <a href="/affiliate-disclosure">Affiliate Disclosure</a>
+          <a href="/sitemap">Sitemap</a>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- AFFILIATE DISCLAIMER -->
+    <div class="affiliate-disclaimer">
+      <div class="container">
+        <p>
+          <strong style="color:rgba(218,239,254,0.5)">Affiliate Disclosure:</strong>
+          StackSphere participates in affiliate programs. We may earn commissions on purchases made
+          through links on this site at no additional cost to you. Our editorial opinions remain independent.
+        </p>
+      </div>
+    </div>
+
+  </footer>
+
+</body>
+</html>
